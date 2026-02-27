@@ -1,0 +1,62 @@
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+}
+
+#container-1{
+    padding-top: 10px;
+}
+
+#card-1{
+    border: 1px solid black;
+}
+
+#AlertName{
+    margin-top: 3px;
+}
+#AlertNumber{
+    margin-top: 3px;
+}
+#ShowVariableNames{
+    margin-top: 3px;
+}
+#Sum2Numbers{
+    margin-top: 3px;
+}
+#Multiply2Numbers{
+    margin-top: 3px;
+}
+#Subtract2Numbers{
+    margin-top: 3px;
+}
+#Divide2Numbers{
+    margin-top: 3px;
+}
+#CalculateSomeNumbers{
+    margin-top: 3px;
+}
+#ShowcamelCaseExamples{
+    margin-top: 3px;
+}
+/* card-2 */
+.card-2{
+    border: 1px solid black;
+    width: 100%;
+    min-height: 10vh;
+}
+
+#button{
+    margin-top: 20px;
+}
